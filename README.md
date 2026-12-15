@@ -8,7 +8,7 @@
 
 > I'm 14 minutes late to my meeting because my building's entrance keypad rejected my code for 11 minutes; those 11 minutes cost my landlord $180 for a locksmith.
 
-Character count: **160 characters including the trailing LF** (159 text characters plus one LF).
+Verified locally: **161 characters including the trailing LF** (160 text characters plus one LF), 161 bytes, exactly one line, ASCII-only, SHA-256 `108a9b76257fb7c1a82c1d05979664df3b44d38ffe41e9ee0a4f19ff958ad3bb`, and within the 135-176 target band.
 
 ## Run
 
